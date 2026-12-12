@@ -1,0 +1,73 @@
+WVAC - WHERE TO FIND THINGS
+===========================
+
+START HERE
+  README.md          What WVAC is and how to run it on your phone
+  FILE GUIDE.txt     This file
+
+
+I WANT TO CHANGE...                        OPEN THIS
+-------------------------------------------------------------------
+Colours, buttons, cards (whole app)        components\ui.js
+App name, app ID, icon settings            app.json
+App icon and splash screen pictures        assets\wvac\
+
+PET OWNER SIDE
+  Home tab                                 app\(owner)\home.js
+  Appointments tab                         app\(owner)\visits.js
+  Babies tab (pet health)                  app\(owner)\babies.js
+  Profile tab                              app\(owner)\profile.js
+  Tab bar names and icons                  app\(owner)\_layout.js
+  Booking a visit                          app\book.js
+  Adding or editing a pet                  app\pet-form.js
+  Membership and free trial                app\membership.js
+  Bills                                    app\bills.js
+
+CLINIC SIDE
+  Appointments tab                         app\(clinic)\schedule.js
+  Punch In tab                             app\(clinic)\punch.js
+  Stock tab                                app\(clinic)\stock.js
+  Sales tab                                app\(clinic)\sales.js
+  Clinic tab                               app\(clinic)\manage.js
+  Tab bar names and icons                  app\(clinic)\_layout.js
+  Clinic settings (hours, prices, trial)   app\clinic-settings.js
+  Members list                             app\members.js
+  Price list                               app\services.js
+  Patients list                            app\patients.js
+  Vet visit notes                          app\record-form.js
+  Vaccinations                             app\vaccine-form.js
+  Adding or editing a stock item           app\product-form.js
+  New sale                                 app\sale-new.js
+
+BOTH SIDES
+  Sign in                                  app\sign-in.js
+  Sign up                                  app\sign-up.js
+  One pet, appointment, sale or product    app\pet\  app\appointment\
+                                           app\sale\  app\product\
+
+
+BEHIND THE SCENES
+  lib\                   Sign-in, payments, reminders, database connection
+  supabase\schema.sql    The database: tables and security rules
+  supabase\functions\    Payment code that runs on the server
+  package.json           List of libraries the app uses
+  .env.example           Template for your keys. Copy it to ".env"
+
+
+BUSINESS FILES (only on this computer, not on GitHub)
+  business\WVAC Proposal.pdf
+  business\WVAC launch video.mp4
+  business\WVAC build and launch guide.md
+  business\Meeting minutes 2026-12-12.md
+
+
+LEAVE THESE ALONE
+  node_modules\          Downloaded libraries. "npm install" recreates it
+  package-lock.json      Exact library versions. Updated automatically
+  .gitignore             Keeps keys and business files off GitHub
+  .easignore             Picks what is sent when building the app
+
+
+KEEP PRIVATE
+  .env and the business folder. The GitHub repo is public, so anything
+  pushed there can be seen by anyone.

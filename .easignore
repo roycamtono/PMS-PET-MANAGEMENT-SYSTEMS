@@ -1,0 +1,21 @@
+# Files left out when Expo builds the app in the cloud.
+# Expo reads this instead of .gitignore. It leaves .env in on purpose, because
+# the build needs the public Supabase and Stripe keys in it.
+node_modules/
+.expo/
+.git/
+dist/
+/ios
+/android
+/business/
+/supabase/
+.claude/
+*.apk
+*.aab
+*.ipa
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem

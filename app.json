@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "WVAC",
+    "slug": "wvac",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/wvac/icon.png",
+    "scheme": "wvac",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.wvac",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.yourname.wvac",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/wvac/adaptive-icon.png",
+        "backgroundColor": "#0E7C66"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/wvac/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#0E7C66"
+        }
+      ],
+      [
+        "@stripe/stripe-react-native",
+        {
+          "enableGooglePay": false
+        }
+      ]
+    ]
+  }
+}
